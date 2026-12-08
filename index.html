@@ -393,6 +393,10 @@ const VARIANTS_RAW=[
 ["0025-00-00-100","Orange hanbok Pikachu","Pikachu Hanbok laranja","18/09/2026","18/09/2026","PF"],
 ["0025-00-00-101","Astronaut Pikachu","Pikachu Astronauta","04/10/2026","04/10/2026","M"],
 ["0025-00-00-102","Hat and capelet Pikachu","Pikachu Chapéu e capinha","27/10/2026","27/10/2026",""],
+["0025-00-00-103","Elio's cap Pikachu","Pikachu Boné do Elio","19/02/2027","19/02/2027",""],
+["0025-00-00-104","Selene's hat Pikachu","Pikachu Chapéu da Selene","19/02/2027","19/02/2027",""],
+["0025-00-00-105","Elio's hat Pikachu","Pikachu Chapéu do Elio","19/02/2027","19/02/2027",""],
+["0025-00-00-106","Selene's beanie Pikachu","Pikachu Touca da Selene","19/02/2027","19/02/2027",""],
 ["0025-00-01","Clone Pikachu","Pikachu Clone","25/02/2020","","M"],
 ["0025-00-02-13","Libre Cosplay Pikachu","Pikachu Cosplay Libre","13/03/2020","30/11/2020","F"],
 ["0025-00-02-27","Pop Star Cosplay Pikachu","Pikachu Cosplay Popstar","17/07/2021","16/11/2024","F"],
@@ -421,7 +425,8 @@ const DEX_ORDER=[
 "0025-00-00-86","0025-00-00-81","0025-00-00-82","0025-00-00-87","0025-00-00-88","0025-00-00-90",
 "0025-00-00-91","0025-00-00-92","0025-00-00-89","0025-00-00-93","0025-00-00-94","0025-00-00-95",
 "0025-00-00-96","0025-00-00-97","0025-00-00-98","0025-00-00-99","0025-00-00-100","0025-00-00-101",
-"0025-00-00-102","0025G"
+"0025-00-00-102","0025G",
+"0025-00-00-103","0025-00-00-104","0025-00-00-105","0025-00-00-106"
 ];
 const DEX_NUM={};DEX_ORDER.forEach((c,i)=>DEX_NUM[c]=i+1);
 const dexNum=v=>DEX_NUM[v.code]||999;
@@ -490,7 +495,8 @@ const VARIANT_CATS={
 "0025-00-02-60":["recomp"],
 "0025-00-00-102":["hallo"],
 "0025-00-00-96":["pokexciting"],"0025-00-00-97":["pokexciting"],"0025-00-00-98":["pokexciting"],"0025-00-00-99":["pokexciting"],
-"0025-00-00-100":["excursao"],"0025-00-00-101":["parc"],"0025G":["gmax"]
+"0025-00-00-100":["excursao"],"0025-00-00-101":["parc"],"0025G":["gmax"],
+"0025-00-00-103":["bone", "gotour"],"0025-00-00-104":["bone", "gotour"],"0025-00-00-105":["bone", "gotour"],"0025-00-00-106":["bone", "gotour"]
 };
 
 /* Raichu sprite for the costumes that can evolve (same costume on Raichu; CSV ids 0026-00-00-xx) */
@@ -536,6 +542,10 @@ const DEBUT_EVENT={
   "0025-00-00-100":"Pikachu's Autumn Excursion 2026",
   "0025-00-00-101":"World Space Week 2026",
   "0025-00-00-102":"Halloween 2026",
+  "0025-00-00-103":"Pokémon GO Tour: Alola - Kaohsiung",
+  "0025-00-00-104":"Pokémon GO Tour: Alola - Kaohsiung",
+  "0025-00-00-105":"Pokémon GO Tour: Alola - Kaohsiung",
+  "0025-00-00-106":"Pokémon GO Tour: Alola - Kaohsiung",
   "0025-00-00-11":"Holiday 2019",
   "0025-00-00-12":"Pokémon Day 2020",
   "0025-00-00-14":"Pokémon GO Safari Zone St. Louis",
